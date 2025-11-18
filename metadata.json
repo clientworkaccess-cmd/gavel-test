@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice Agent Recruiter",
+  "description": "A web application for users to sign up, provide job details, and interact with an AI voice agent for a mock interview.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
